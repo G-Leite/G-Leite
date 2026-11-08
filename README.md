@@ -1,15 +1,7 @@
 
 ### Oii! I'm Guilherme.
 
-Welcome to my GitHub profile! I'm a professional transitioning into **Quality Assurance & Test Automation**, backed by a strong foundation in IT Support and Python development.
 
----
-
-### 🛠️ Tech Stack & Tools
-* **Languages:** Python
-* **Learning:** Playwright, Cypress, Postman, Robot Framework, BDD (Gherkin).
-* **Process & ITSM:** Jira (Scrum/Kanban), GLPI, Git, GitHub Actions, CI/CD.
-* **Infrastructure:** Linux (Ubuntu Server), Docker, Samba, Troubleshooting & Networking.
 
 ---
 
